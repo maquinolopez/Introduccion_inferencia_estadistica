@@ -95,3 +95,7 @@ Brindar una introducción intuitiva y práctica a los conceptos fundamentales de
 ---
 
 ¡Esperamos que disfrutes del curso y te motives a seguir explorando el fascinante mundo de la estadística!
+
+---
+
+![github_qr](github_qr.png)
